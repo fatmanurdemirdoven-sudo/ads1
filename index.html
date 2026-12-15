@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Dentafd - Diş Sağlığı Eğitim Platformu">
+<title>Dentafd | Diş Sağlığı Akademisi</title>
+<style>
+:root{--ink:#163044;--teal:#087c83;--pale:#e5f4f2;--bg:#f7fafc;--muted:#637985}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif}
+header{background:#fff;padding:17px max(5vw,18px);display:flex;align-items:center;justify-content:space-between;gap:15px;box-shadow:0 2px 12px #1533440b}
+.brand{display:flex;align-items:center;gap:11px}.logo{background:var(--pale);padding:10px;border-radius:13px;font-size:25px}
+.brand strong{display:block;color:var(--teal);font-size:22px;letter-spacing:1px}.brand small{color:var(--muted)}
+.tagline{font-size:11px;font-weight:800;letter-spacing:1px;color:var(--teal)}
+nav{display:flex;gap:8px;padding:12px max(5vw,18px);background:#fff;border-top:1px solid #edf1f2;overflow-x:auto}
+nav button,.btn{border:0;border-radius:10px;padding:10px 14px;background:#eef5f6;color:#17465a;font-weight:700;cursor:pointer;white-space:nowrap}
+nav button.active,.btn.primary{background:var(--teal);color:#fff}
+main{max-width:1050px;margin:auto;padding:25px 18px 55px}.page{display:none}.page.active{display:block}
+.hero{background:linear-gradient(120deg,#092d46,#126b78);color:white;padding:42px 30px;border-radius:20px;position:relative;overflow:hidden}
+.hero:after{content:"🦷";position:absolute;right:30px;bottom:-25px;font-size:155px;opacity:.16}
+.eyebrow{font-size:11px;letter-spacing:2px;font-weight:800;color:#a6e6db}.hero h1{font-size:clamp(30px,5vw,48px);line-height:1.1;margin:15px 0}.hero p{max-width:480px;color:#d7ebed;line-height:1.7}
+.hero .btn{background:white;color:#075c68;margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0}
+.card{background:#fff;border:1px solid #e4edf0;border-radius:16px;padding:19px;box-shadow:0 5px 20px #16304406}
+.card .emoji{font-size:29px}.card h3{margin:9px 0 7px;color:#163c50}.card p{font-size:14px;color:var(--muted);line-height:1.6;margin:0}
+h2{font-size:21px;margin:26px 0 13px}.topic-list{background:#fff;border:1px solid #e4edf0;border-radius:15px;overflow:hidden}
+.topic{padding:15px 17px;border-bottom:1px solid #e9eff1;display:flex;align-items:center;gap:12px}.topic:last-child{border:0}.topic span{font-size:22px}
+.muted{color:var(--muted);font-size:13px;line-height:1.6}
+.quizbox{background:white;border:1px solid #e4edf0;border-radius:16px;padding:20px}
+.option{display:block;width:100%;text-align:left;margin:9px 0;padding:13px;border:1px solid #dce8ec;border-radius:10px;background:#fff;color:var(--ink);cursor:pointer}
+.option:hover{border-color:var(--teal);background:#edf8f7}.option:disabled{cursor:default}
+.feedback{margin-top:12px;padding:12px;border-radius:10px;background:#edf8f7;font-weight:700}
+footer{text-align:center;padding:22px;color:#718691;font-size:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}.hero{padding:55px 48px}.hero:after{font-size:190px;right:70px}}
+@media(max-width:480px){.tagline{display:none}main{padding-top:16px}.hero{padding:30px 22px}.hero:after{right:4px;font-size:105px}.grid{gap:10px}.card{padding:14px}.card h3{font-size:15px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="logo">🦷</div><div><strong>DENTAFD</strong><small>Diş Sağlığı Akademisi</small></div></div><div class="tagline">LEARN · PRACTICE · GROW</div></header>
+<nav aria-label="Ana menü">
+<button class="active" data-page="home">Ana Sayfa</button><button data-page="courses">Dersler</button><button data-page="library">Kütüphane</button><button data-page="quiz">Test Merkezi</button><button data-page="about">Hakkımızda</button>
+</nav>
+<main>
+<section class="page active" id="home">
+<div class="hero"><div class="eyebrow">DİŞ SAĞLIĞI EĞİTİM PLATFORMU</div><h1>Gülüşün arkasındaki<br>bilimi keşfet.</h1><p>Ağız ve diş sağlığı alanında öğren, kendini geliştir ve bilgini test et. Temel kavramlardan klinik bilgilere uzanan eğitim yolculuğuna başla.</p><button class="btn" onclick="showPage('courses')">Eğitime başla →</button></div>
+<div class="grid">
+<div class="card"><div class="emoji">📚</div><h3>Eğitim içerikleri</h3><p>Temel diş hekimliği konuları ve ders notları.</p></div>
+<div class="card"><div class="emoji">🧪</div><h3>Klinik bilgiler</h3><p>Malzemeler, aletler ve klinik uygulamalar.</p></div>
+<div class="card"><div class="emoji">📝</div><h3>Bilgi testleri</h3><p>Çoktan seçmeli sorularla kendini dene.</p></div>
+<div class="card"><div class="emoji">🔬</div><h3>Bilimsel öğrenme</h3><p>Anatomi ve ağız sağlığını keşfet.</p></div>
+</div>
+<h2>Popüler eğitim konuları</h2><div class="grid">
+<div class="card"><div class="emoji">🦷</div><h3>Diş Anatomisi</h3><p>Dişlerin yapısı, bölümleri ve görevleri.</p></div>
+<div class="card"><div class="emoji">🩻</div><h3>Dental Radyoloji</h3><p>Röntgen, görüntüleme ve radyasyon güvenliği.</p></div>
+<div class="card"><div class="emoji">🧴</div><h3>Dental Materyaller</h3><p>Dolgu ve kanal tedavisinde kullanılan materyaller.</p></div>
+<div class="card"><div class="emoji">🩺</div><h3>Enfeksiyon Kontrolü</h3><p>Sterilizasyon, dezenfeksiyon ve kişisel koruyucu ekipman.</p></div>
+</div>
+</section>
+<section class="page" id="courses"><h1>Dersler</h1><p class="muted">Ağız ve diş sağlığı eğitiminde temel başlıkları keşfet.</p><div class="topic-list">
+<div class="topic"><span>🦷</span><div><b>Diş Anatomisi ve Morfolojisi</b><div class="muted">Diş dokuları, yüzeyleri, numaralandırma ve diş grupları.</div></div></div>
+<div class="topic"><span>🩻</span><div><b>Dental Radyoloji</b><div class="muted">Radyasyonun etkileri, görüntüleme teknikleri ve korunma.</div></div></div>
+<div class="topic"><span>🧪</span><div><b>Restoratif Diş Tedavisi</b><div class="muted">Kompozit restorasyon, asit, bond ve restoratif materyaller.</div></div></div>
+<div class="topic"><span>🦠</span><div><b>Enfeksiyon Kontrolü</b><div class="muted">Sterilizasyon, dezenfeksiyon, asepsi ve antisepsi.</div></div></div>
+<div class="topic"><span>🧰</span><div><b>Endodonti</b><div class="muted">Kanal tedavisi aşamaları, eğeler ve irrigasyon solüsyonları.</div></div></div>
+<div class="topic"><span>🩺</span><div><b>Ağız, Diş ve Çene Cerrahisi</b><div class="muted">Hasta değerlendirmesi, tanı ve cerrahi aletler.</div></div></div>
+</div><p class="muted">Eğitim notu: Bu başlıklar genel öğrenme amaçlıdır; klinik işlemler yetkili sağlık profesyonellerinin gözetiminde yürütülmelidir.</p></section>
+<section class="page" id="library"><h1>Öğrenme Kütüphanesi</h1><p class="muted">Hızlı tekrar için temel kavramlar.</p><div class="topic-list">
+<div class="topic"><span>📖</span><div><b>Mine (Enamel)</b><div class="muted">Dişin ağız ortamına bakan, vücudun en sert dokusudur.</div></div></div>
+<div class="topic"><span>📖</span><div><b>Dentin</b><div class="muted">Minenin ve sementin altında bulunan, dişin büyük bölümünü oluşturan dokudur.</div></div></div>
+<div class="topic"><span>📖</span><div><b>Pulpa</b><div class="muted">Dişin merkezinde yer alan; damar ve sinir içeren canlı bağ dokusudur.</div></div></div>
+<div class="topic"><span>📖</span><div><b>Periodonsiyum</b><div class="muted">Dişi çevreleyen ve destekleyen dokuların bütünüdür.</div></div></div>
+<div class="topic"><span>📖</span><div><b> sterilizasyon</b><div class="muted">Uygun yöntemlerle mikroorganizmaların ve bakteriyel sporların tümünün ortadan kaldırılmasıdır.</div></div></div>
+</div></section>
+<section class="page" id="quiz"><h1>Test Merkezi</h1><p class="muted">Kısa testle bilgini kontrol et. Her soruda bir seçenek işaretle.</p><div class="quizbox"><div id="qcount" class="muted">Soru 1 / 5</div><h3 id="question"></h3><div id="options"></div><div id="feedback" aria-live="polite"></div><button id="next" class="btn primary" style="display:none;margin-top:12px" onclick="nextQuestion()">Sonraki soru →</button><div id="score" style="margin-top:14px;font-weight:800"></div></div></section>
+<section class="page" id="about"><h1>Dentafd hakkında</h1><div class="card"><div class="emoji">🦷</div><h3>Bilgiyle güçlenen sağlıklı gülüşler.</h3><p>Dentafd, ağız ve diş sağlığı alanında öğrenmek isteyen öğrenciler için tasarlanmış eğitim odaklı bir platform arayüzüdür. Temel ders başlıkları, kısa kavram notları ve interaktif test alanı sunar.</p><p class="muted" style="margin-top:14px">İçerikler eğitim ve genel bilgilendirme amaçlıdır; tanı veya tedavi önerisi yerine geçmez.</p></div></section>
+</main>
+<footer>© 2026 Dentafd · Diş Sağlığı Akademisi</footer>
+<script>
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));window.scrollTo({top:0,behavior:'smooth'})}
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+const questions=[
+{q:"Dişin en sert dokusu hangisidir?",a:["Dentin","Mine","Pulpa","Sement"],c:1,e:"Mine (enamel), dişin en sert dokusudur."},
+{q:"Dişin damar ve sinir içeren canlı dokusu hangisidir?",a:["Mine","Sement","Pulpa","Dentin"],c:2,e:"Pulpa, dişin merkezinde damar ve sinirleri içeren dokudur."},
+{q:"Aşağıdakilerden hangisi dişin destek dokularındandır?",a:["Periodontal ligament","Mine","Pulpa odası","Tüberkül"],c:0,e:"Periodontal ligament dişi alveol kemiğine bağlayan destek dokusudur."},
+{q:"Radyasyondan korunmada temel ilkelerden biri hangisidir?",a:["Süreyi artırmak","Mesafeyi azaltmak","Süreyi azaltmak","Koruyucuyu çıkarmak"],c:2,e:"Maruziyet süresini azaltmak radyasyondan korunmanın temel ilkelerindendir."},
+{q:"Sterilizasyonun amacı nedir?",a:["Yalnız görünür kiri gidermek","Tüm mikroorganizmaları ve sporları yok etmek","Sadece kokuyu gidermek","Aletleri kurutmak"],c:1,e:"Sterilizasyon, mikroorganizmaların ve bakteriyel sporların tümünün ortadan kaldırılmasıdır."}
+];let qi=0,points=0,answered=false;
+function renderQ(){answered=false;let q=questions[qi];document.getElementById('qcount').textContent=`Soru ${qi+1} / ${questions.length}`;document.getElementById('question').textContent=q.q;document.getElementById('feedback').textContent='';document.getElementById('next').style.display='none';document.getElementById('score').textContent='';let box=document.getElementById('options');box.innerHTML='';q.a.forEach((a,i)=>{let b=document.createElement('button');b.className='option';b.textContent=String.fromCharCode(65+i)+') '+a;b.onclick=()=>choose(i);box.appendChild(b)})}
+function choose(i){if(answered)return;answered=true;let q=questions[qi];if(i===q.c)points++;document.querySelectorAll('.option').forEach((b,j)=>{b.disabled=true;if(j===q.c)b.style.borderColor='#087c83'});document.getElementById('feedback').className='feedback';document.getElementById('feedback').textContent=(i===q.c?'✓ Doğru! ':'✕ Doğru cevap: '+q.a[q.c]+'. ')+q.e;document.getElementById('next').style.display='inline-block';}
+function nextQuestion(){qi++;if(qi<questions.length)renderQ();else{document.getElementById('qcount').textContent='Test tamamlandı';document.getElementById('question').textContent='Tebrikler, testi bitirdin!';document.getElementById('options').innerHTML='';document.getElementById('feedback').textContent='';document.getElementById('next').style.display='none';document.getElementById('score').textContent=`Sonucun: ${points} / ${questions.length} doğru`;let r=document.createElement('button');r.className='btn primary';r.textContent='Testi yeniden çöz';r.onclick=()=>{qi=0;points=0;renderQ()};document.getElementById('score').appendChild(r)}}
+renderQ();
+</script>
+</body></html>
